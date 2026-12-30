@@ -19,7 +19,7 @@
 <a name="key-features"></a>
 ## Key Features
 
-- **Outfit Refit (BETA)**<p>Fit a single piece or a complete outfit to another body type. Create copies for all seven other body types in one go and keep the originals intact. Outfit fitting is still in beta. Check cloth, seams and armour for clipping in game. Some pieces may need a little manual adjustment.</p>
+- **Outfit Refit (BETA)**<p>Fit a single piece or a complete outfit to another body type. Create copies for all seven other body types in one go and keep the originals intact. Outfit fitting is still in beta and is a work in progress. Some pieces will probably need a little manual adjustment.</p>
 - **Jetpack thrusters**<p>Position single, dual or quad thrusters with visual guides. Refit carries their attachment points over to the new body type.</p>
 - **Weapon attachments**<p>Add custom points or start with a Blaster Pistol, Assault Cannon, Lightsaber, Dualsaber or Vibrosword preset.</p>
 - **Creature attachments**<p>Move effects between bones and repair attachments that reference missing bones.</p>

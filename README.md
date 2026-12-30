@@ -43,9 +43,9 @@
 
 ### Manual install
 
-1. Drag the link above into Blender’s 3D Viewport.
-2. If Blender asks to add the Refit repository, confirm it and drag the link in again.
-3. Confirm the installation. Allow online access in Blender for downloads and update checks.
+1. [Download the Refit extension ZIP][download] and leave it zipped.
+2. In Blender, open **Edit → Preferences → Add-ons**.
+3. Open the **▾** menu, choose **Install from Disk** and select the downloaded ZIP.
 
 <details>
 <summary>Set up update notifications</summary>

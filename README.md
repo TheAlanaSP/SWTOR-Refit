@@ -35,9 +35,8 @@
 
 <a name="installation"></a>
 ## Installation
-<br />
 
-[![Drag and drop into Blender](docs/install.svg)][install]
+### Automatic install
 
 1. Drag the button or [this install link][install] into Blender’s 3D Viewport.
 2. If Blender asks to add the Refit repository, confirm it and drag the link in again.

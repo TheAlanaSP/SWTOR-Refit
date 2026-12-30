@@ -1,6 +1,6 @@
 # Publishing SWTOR Refit
 
-Extract the GitHub bundle and upload its contents to the root of the public `TheAlanaSP/SWTOR-Refit` repository on `main`. Keep the ZIP inside `extensions` intact. The [install links](../README.md#install-swtor-refit) use those exact paths.
+Extract the GitHub bundle and upload its contents to the root of the public `TheAlanaSP/SWTOR-Refit` repository on `main`. Keep the ZIP inside `extensions` intact. The [install links](../README.md#installation) use those exact paths.
 
 ## Future versions
 

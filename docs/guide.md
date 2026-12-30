@@ -1,6 +1,6 @@
 # SWTOR Refit user guide
 
-[Installation](../README.md#install-swtor-refit)
+[Installation](../README.md#installation)
 
 ## Attachment display
 

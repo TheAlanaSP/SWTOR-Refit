@@ -1,60 +1,81 @@
 <p align="center">
-  <img src="docs/banner.svg" width="100%" alt="SWTOR Refit · GR2 tools for Blender 4.5 and newer">
+  <img src="docs/logo.png" width="240" alt="SWTOR Refit">
 </p>
 
 <p align="center">
-  <strong>Fit an outfit to seven other body types, position jetpack effects and edit weapon attachments in Blender.</strong>
+  Refit outfits across all eight SWTOR body types, edit attachments and transfer GR2 data.<br>
+  <strong>Built for Blender 4.5+</strong>
 </p>
+
 <p align="center">
-  <a href="docs/guide.md">User guide</a> &nbsp; · &nbsp;
-  <a href="https://github.com/SWTOR-Slicers/WikiPedia/wiki">SWTOR Slicers Wiki</a> &nbsp; · &nbsp;
-  <a href="https://discord.gg/NZadazQAcH">Slicers Discord</a> &nbsp; · &nbsp;
-  <a href="https://github.com/TheAlanaSP/SWTOR-Refit/issues">Report a bug</a>
+  <a href="#key-features">Key Features</a> &nbsp;•&nbsp;
+  <a href="#requirements">Requirements</a> &nbsp;•&nbsp;
+  <a href="#installation">Installation</a> &nbsp;•&nbsp;
+  <a href="#support">Support</a> &nbsp;•&nbsp;
+  <a href="#report-a-bug">Report a Bug</a>
 </p>
 
-## Install SWTOR Refit
+## Key Features
 
-**Blender 4.5 or newer** · Use SWTOR IO Tools for GR2 import and export.
+- **Outfit Refit (Beta)** – Fit a single piece or a complete outfit to another body type. Create copies for all seven other body types in one go and keep the originals intact.
+- **Jetpack thrusters** – Position single, dual or quad thrusters with visual guides. Refit carries their attachment points over to the new body type.
+- **Weapon attachments** – Add custom points or start with a Blaster Pistol, Assault Cannon, Lightsaber, Dualsaber or Vibrosword preset.
+- **Creature attachments** – Move effects between bones and repair attachments that reference missing bones.
+- **GR2 data transfer** – Copy attachment records, material metadata, bone bounds and other GR2 properties from one mesh to several others.
 
-If you already have the legacy SWTOR Edit or Refit add-on enabled, disable it and restart Blender before installing the extension. Both versions register the same tools.
+Outfit fitting is still in beta. Check cloth, seams and armour for clipping in game. Some pieces may need a little manual adjustment.
+
+## Requirements
+
+- [Blender](https://www.blender.org/download/) 4.5 or newer.
+- **SWTOR IO Tools** for importing and exporting GR2 files.
+
+## Installation
+
+If you have a legacy copy of **SWTOR Edit** or **Refit** enabled, disable it and restart Blender first.
+
+### Drag and drop
 
 [![Drag and drop into Blender](docs/install.svg)][install]
 
-Drag the button or [drag this text link][install] into Blender's 3D Viewport. If Blender asks to add the repository, confirm it and drag the link a second time to install Refit. Allow online access for downloads and update checks.
+1. Drag the button or [this install link][install] into Blender’s 3D Viewport.
+2. If Blender asks to add the Refit repository, confirm it and drag the link in again.
+3. Confirm the installation. Allow online access in Blender for downloads and update checks.
 
-**Prefer a manual install?** [Download the extension ZIP][download] and choose **Edit → Preferences → Add-ons → ▾ → Install from Disk**. Select the ZIP without extracting it.
+### Manual install
 
-Open the 3D Viewport, press **N** and choose **SWTOR → Refit**.
+1. [Download the Refit extension ZIP][download] and leave it zipped.
+2. In Blender, open **Edit → Preferences → Add-ons**.
+3. Open the **▾** menu, choose **Install from Disk** and select the downloaded ZIP.
+
+**Open Refit** by pressing **N** in the 3D Viewport and choosing **SWTOR → Refit**.
 
 <details>
-<summary><strong>Updates and manual repository setup</strong></summary>
+<summary>Set up update notifications</summary>
 
-If you installed from disk or dragging a link is unavailable, open **Preferences → Get Extensions → Repositories → + → Add Remote Repository**. Paste the [repository URL][repository] below, then install SWTOR Refit from that repository.
+If you installed from disk, add the [Refit repository][repository] under **Preferences → Get Extensions → Repositories → + → Add Remote Repository**. Paste the URL below and install Refit from that repository.
 
 ```text
 https://raw.githubusercontent.com/TheAlanaSP/SWTOR-Refit/main/extensions/index.json
 ```
 
-Enable **Check for Updates on Startup** for the repository to get notifications. Install available updates in **Get Extensions**. An isolated ZIP install does not subscribe you to this feed.
+Enable **Check for Updates on Startup** for the repository. You can install available updates under **Get Extensions**.
 
 </details>
 
-## What can I do with Refit?
+## Support
 
-| Sidebar tab | Tools |
-| --- | --- |
-| **Data** | Copy selected GR2 properties from one source to multiple meshes. Review the overwrite setting before applying. |
-| **Weapon** | Preview five weapon presets, move the handles or create custom points. Cancel to keep the original records. |
-| **Creature** | Edit attachments relative to rest bones. Missing bones preview at the root so you can fix their parent. |
-| **Outfits** | Position single, dual or quad thrusters. Refit copies to one or all other body types. |
+- [Refit User Guide](docs/guide.md) – Learn how to fit outfits, position thrusters and edit attachments.
+- [SWTOR Slicers Wiki](https://github.com/SWTOR-Slicers/WikiPedia/wiki) – Find guides for working with SWTOR game assets.
+- [SWTOR Slicers Discord](https://discord.gg/NZadazQAcH) – Ask questions and share your work with the community.
 
-**Outfit Refit is in beta.** Check cloth, seams and clipping in game. To generate seven sets of copies, enable **Show All Body Types** under the cog, then select **All Body Types** as your target.
+## Report a Bug
 
-**Weapon presets** include Blaster Pistol, Assault Cannon, Lightsaber, Dualsaber and Vibrosword. Blaster Rifle, Sniper Rifle and Double-Bladed Vibrosword support manual editing while their presets are pending.
+[Open a GitHub issue](https://github.com/TheAlanaSP/SWTOR-Refit/issues/new) with your Blender and Refit versions, the steps to reproduce the problem and what you expected to happen. For fitting issues, include the source and target body types and a screenshot if possible.
 
 ---
 
-Created by **AlanaSP** · [GPL-3.0-or-later](LICENSE) for the add-on code · [Source guide](docs/source.md) · [Build and publish](docs/publishing.md)
+Created by **AlanaSP** · [GPL-3.0-or-later](LICENSE) · [Source guide](docs/source.md) · [Build and publish](docs/publishing.md)
 
 [install]: https://raw.githubusercontent.com/TheAlanaSP/SWTOR-Refit/main/extensions/swtor_refit-1.0.0.zip?repository=https%3A%2F%2Fraw.githubusercontent.com%2FTheAlanaSP%2FSWTOR-Refit%2Fmain%2Fextensions%2Findex.json&blender_version_min=4.5.0
 [download]: https://raw.githubusercontent.com/TheAlanaSP/SWTOR-Refit/main/extensions/swtor_refit-1.0.0.zip

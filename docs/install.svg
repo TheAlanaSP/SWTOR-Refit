@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="344" height="52" viewBox="0 0 344 52">
-<rect x="1" y="1" width="342" height="50" rx="8" fill="#d9efff" stroke="#1688dd" stroke-width="2" stroke-dasharray="6 4"/>
-<path d="M30 14V38M18 26H42M25 19L30 14L35 19M25 33L30 38L35 33M23 21L18 26L23 31M37 21L42 26L37 31" stroke="#126db8" stroke-width="2" fill="none" stroke-linejoin="round"/>
-<text x="60" y="33" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="bold" fill="#075995">Drag and drop into Blender</text>
-</svg>
